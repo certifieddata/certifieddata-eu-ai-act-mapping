@@ -4,6 +4,25 @@ A public, machine-readable mapping from **EU AI Act** articles to the **Certifie
 
 > **Not legal advice.** This mapping is maintained by CertifiedData engineers and reviewed against the published Regulation text. Read the Act, consult counsel, and verify fit for your specific use case.
 
+## Developer on-ramp
+
+Turn the mapping into evidence you can produce today:
+
+1. **Read the mapping:** [`mapping.md`](./mapping.md) for people, [`mapping.json`](./mapping.json) for tools.
+2. **Certify an artifact in CI:** the [CertifiedData Certify GitHub Action](https://github.com/certifieddata/certifieddata-manifest-examples) notarizes a file or manifest and returns a certificate ID and a public verify URL.
+
+   ```yaml
+   - uses: certifieddata/certifieddata-manifest-examples@v1
+     id: certify
+     with:
+       file: manifest.json
+   ```
+3. **Verify independently:** use the [public verifier](https://certifieddata.io/verify), or verify offline with the [`@certifieddata/verify`](https://github.com/certifieddata/certifieddata-public) toolkit. No account is needed to verify.
+4. **Try it free:** the first dataset certificate, public verification, 3 notarizations and the Evidence Gap Check cost nothing ([pricing](https://certifieddata.io/pricing)). After that: $99 per certificate, $5 per notarization (5 for $15).
+5. **Need it done for one workflow?** The [Evidence Pack](https://certifieddata.io/evidence-pack) is a $2,500 fixed-fee engagement delivered in 10 business days. It supports evidence for your own compliance work; it is not legal advice or an audit.
+
+Background reading: Synthetic Data News covers the Act in its [EU AI Act guide](https://syntheticdatanews.com/ai-governance/eu-ai-act), including [Article 10](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-10-data-governance), [Article 12](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-12-record-keeping) and [Article 13](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-13-transparency).
+
 ## What's here
 
 ```
