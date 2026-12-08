@@ -1,12 +1,10 @@
 # certifieddata-eu-ai-act-mapping
 
-A public, machine-readable mapping from **EU AI Act** articles to the **CertifiedData primitives** that satisfy — in whole or in part — the corresponding obligations. Intended as procurement evidence, auditor reference, and a living document the community can correct.
+A public, machine-readable mapping from **EU AI Act** articles to the **CertifiedData records** that can support parts of each obligation. You can use it in procurement reviews or audits, and anyone can suggest a correction.
 
-> **Not legal advice.** This mapping is maintained by CertifiedData engineers and reviewed against the published Regulation text. Read the Act, consult counsel, and verify fit for your specific use case.
+> **Not legal advice.** CertifiedData engineers maintain this mapping and check it against the published Regulation text. For your own situation, read the Act and talk to counsel.
 
-## Developer on-ramp
-
-Turn the mapping into evidence you can produce today:
+## Getting started
 
 1. **Read the mapping:** [`mapping.md`](./mapping.md) for people, [`mapping.json`](./mapping.json) for tools.
 2. **Certify an artifact in CI:** the [CertifiedData Certify GitHub Action](https://github.com/certifieddata/certifieddata-manifest-examples) notarizes a file or manifest and returns a certificate ID and a public verify URL. It is [available on GitHub Marketplace](https://github.com/marketplace/actions/certifieddata-certify).
@@ -18,10 +16,15 @@ Turn the mapping into evidence you can produce today:
        file: manifest.json
    ```
 3. **Verify independently:** use the [public verifier](https://certifieddata.io/verify), or verify offline with the [`@certifieddata/verify`](https://github.com/certifieddata/certifieddata-public) toolkit. No account is needed to verify.
-4. **Try it free:** the first dataset certificate, public verification, 3 notarizations and the Evidence Gap Check cost nothing ([pricing](https://certifieddata.io/pricing)). After that: $99 per certificate, $5 per notarization (5 for $15).
-5. **Need it done for one workflow?** The [Evidence Pack](https://certifieddata.io/evidence-pack) is a $2,500 fixed-fee engagement delivered in 10 business days. It supports evidence for your own compliance work; it is not legal advice or an audit.
+Pricing: [certifieddata.io/pricing](https://certifieddata.io/pricing)
 
-Background reading: Synthetic Data News covers the Act in its [EU AI Act guide](https://syntheticdatanews.com/ai-governance/eu-ai-act), including the [Article 50 transparency guide](https://syntheticdatanews.com/eu-ai-act/article-50) (chatbots, synthetic content, deepfakes, marking and labelling, with verified dates and official sources), including [Article 10](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-10-data-governance), [Article 12](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-12-record-keeping) and [Article 13](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-13-transparency).
+## Background reading
+
+Synthetic Data News has plain-language guides to the Act:
+
+* [EU AI Act guide](https://syntheticdatanews.com/ai-governance/eu-ai-act)
+* [Article 50 transparency guide](https://syntheticdatanews.com/eu-ai-act/article-50): chatbots, synthetic content, deepfakes, marking and labelling, with checked dates and official sources
+* [Article 10](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-10-data-governance), [Article 12](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-12-record-keeping) and [Article 13](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-13-transparency)
 
 ## What's here
 
@@ -43,7 +46,7 @@ Background reading: Synthetic Data News covers the Act in its [EU AI Act guide](
 
 ## Covered articles (high-risk system obligations + transparency)
 
-| Article | Topic | Primary CertifiedData primitive |
+| Article | Topic | Related CertifiedData records |
 |---|---|---|
 | 9 | Risk management system | Decision Ledger · Artifact registry · Transparency center |
 | 10 | Data and data governance | Certified dataset lineage · Manifest submission · Dataset fingerprints |
@@ -59,20 +62,20 @@ See [`mapping.md`](./mapping.md) for the full text and [`mapping.json`](./mappin
 
 ### In a procurement response
 
-Reference `mapping.json` directly — it's stable, versioned, and keyed by article number so procurement-review tools can parse it.
+Point to `mapping.json` directly. It is versioned and keyed by article number, so review tools can read it.
 
 ### In a due-diligence review
 
 Each `articles/article-*.md` file lists:
 
 * The obligation (in plain language with a pointer to the Act)
-* The CertifiedData primitives that satisfy it
+* The CertifiedData records that can support it
 * What remains your responsibility
 * Links to live demonstration surfaces on certifieddata.io
 
-### In your own SBOM-like AI BoM
+### In your own AI inventory
 
-Use the `primitives` keys from `mapping.json` as tags in your AI Bill of Materials. Every CertifiedData artifact carries these same primitives in its metadata.
+You can use the `primitives` keys from `mapping.json` as tags in your own list of AI components. CertifiedData artifacts carry the same keys in their metadata.
 
 ## Corrections & contributions
 
@@ -83,4 +86,4 @@ Use the `primitives` keys from `mapping.json` as tags in your AI Bill of Materia
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT. See [LICENSE](./LICENSE).
