@@ -1,6 +1,6 @@
 # EU AI Act ↔ CertifiedData primitive mapping
 
-This document maps obligations under **Regulation (EU) 2024/1689** (the EU AI Act) to the **CertifiedData primitives** that satisfy them in whole or in part.
+This document maps obligations under **Regulation (EU) 2024/1689** (the EU AI Act) to the **CertifiedData records** that can support parts of each one.
 
 > **Not legal advice.** Read the Regulation. Consult counsel. Verify fit for your specific deployment.
 
