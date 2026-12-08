@@ -1,5 +1,9 @@
 # Article 50 — Transparency obligations for certain AI systems
 
+## Dates (checked 8 December 2026)
+
+Article 50 applies from 2 August 2026. Regulation (EU) 2026/1744 (the Digital Omnibus on AI) added Article 111(4), which gave providers of generative AI systems placed on the market before 2 August 2026 until 2 December 2026 to comply with the machine-readable marking duty in Article 50(2). That transition has ended. Sources: [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), [Commission Article 50 guidelines (C/2026/6005)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005), [Code of Practice on Transparency of AI-generated Content](https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content).
+
 ## Obligation (paraphrased)
 
 Providers and deployers of certain AI systems — including interactive systems, emotion-recognition, biometric categorization, and generative AI producing synthetic audio / image / video / text — must meet specified transparency obligations. For generative systems, outputs must be marked as artificially generated or manipulated in a machine-readable format, where technically feasible.
@@ -30,6 +34,8 @@ Durable, queryable public record. An end user, journalist, or regulator can look
 
 ## Where to see it live
 
+* [syntheticdatanews.com/eu-ai-act/article-50](https://syntheticdatanews.com/eu-ai-act/article-50): editorial guide to Article 50 with ten content-type pages
+* [certifieddata.io/eu-ai-act/article-50](https://certifieddata.io/eu-ai-act/article-50): which records can support an Article 50 evidence file
 * [certifieddata.io/manifest](https://certifieddata.io/manifest) — manifest-based certification
 * [certifieddata.io/certified-publishing](https://certifieddata.io/certified-publishing) — publishing flow
 * [certifieddata.io/agent-commerce](https://certifieddata.io/agent-commerce) — signed receipts

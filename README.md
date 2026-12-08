@@ -21,7 +21,7 @@ Turn the mapping into evidence you can produce today:
 4. **Try it free:** the first dataset certificate, public verification, 3 notarizations and the Evidence Gap Check cost nothing ([pricing](https://certifieddata.io/pricing)). After that: $99 per certificate, $5 per notarization (5 for $15).
 5. **Need it done for one workflow?** The [Evidence Pack](https://certifieddata.io/evidence-pack) is a $2,500 fixed-fee engagement delivered in 10 business days. It supports evidence for your own compliance work; it is not legal advice or an audit.
 
-Background reading: Synthetic Data News covers the Act in its [EU AI Act guide](https://syntheticdatanews.com/ai-governance/eu-ai-act), including [Article 10](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-10-data-governance), [Article 12](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-12-record-keeping) and [Article 13](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-13-transparency).
+Background reading: Synthetic Data News covers the Act in its [EU AI Act guide](https://syntheticdatanews.com/ai-governance/eu-ai-act), including the [Article 50 transparency guide](https://syntheticdatanews.com/eu-ai-act/article-50) (chatbots, synthetic content, deepfakes, marking and labelling, with verified dates and official sources), including [Article 10](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-10-data-governance), [Article 12](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-12-record-keeping) and [Article 13](https://syntheticdatanews.com/ai-governance/standards/eu-ai-act-article-13-transparency).
 
 ## What's here
 
