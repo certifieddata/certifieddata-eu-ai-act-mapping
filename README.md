@@ -9,7 +9,7 @@ A public, machine-readable mapping from **EU AI Act** articles to the **Certifie
 Turn the mapping into evidence you can produce today:
 
 1. **Read the mapping:** [`mapping.md`](./mapping.md) for people, [`mapping.json`](./mapping.json) for tools.
-2. **Certify an artifact in CI:** the [CertifiedData Certify GitHub Action](https://github.com/certifieddata/certifieddata-manifest-examples) notarizes a file or manifest and returns a certificate ID and a public verify URL.
+2. **Certify an artifact in CI:** the [CertifiedData Certify GitHub Action](https://github.com/certifieddata/certifieddata-manifest-examples) notarizes a file or manifest and returns a certificate ID and a public verify URL. It is [available on GitHub Marketplace](https://github.com/marketplace/actions/certifieddata-certify).
 
    ```yaml
    - uses: certifieddata/certifieddata-manifest-examples@v1
