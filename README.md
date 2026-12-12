@@ -1,5 +1,10 @@
 # certifieddata-eu-ai-act-mapping
 
+## Direction: agent acquisition and evidence
+
+The public mapping helps humans and agents evaluate which evidence types may support specific obligations. Maintain dated citations, exact scope, versioned machine-readable mappings and limitations; no claim that a certificate or receipt establishes regulatory compliance. Encourage corrections and independent use.
+
+
 A public, machine-readable mapping from **EU AI Act** articles to the **CertifiedData records** that can support parts of each obligation. You can use it in procurement reviews or audits, and anyone can suggest a correction.
 
 > **Not legal advice.** CertifiedData engineers maintain this mapping and check it against the published Regulation text. For your own situation, read the Act and talk to counsel.
